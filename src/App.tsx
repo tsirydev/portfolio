@@ -1,0 +1,31 @@
+import Navbar from './components/Navbar'
+import Footer from './components/Footer'
+import Hero from './sections/Hero'
+import About from './sections/About'
+import Skills from './sections/Skills'
+import Experience from './sections/Experience'
+import Projects from './sections/Projects'
+import Github from './sections/Github'
+import Resume from './sections/Resume'
+import Contact from './sections/Contact'
+
+function App() {
+  return (
+    <>
+      <Navbar />
+      <main>
+        <Hero />
+        <About />
+        <Skills />
+        <Experience />
+        <Projects />
+        <Github />
+        <Resume />
+        <Contact />
+      </main>
+      <Footer />
+    </>
+  )
+}
+
+export default App
