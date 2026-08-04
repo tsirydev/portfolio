@@ -14,7 +14,7 @@ function Resume() {
             compétences.
           </p>
           <a
-            href="/cv.pdf"
+            href={`${import.meta.env.BASE_URL}cv.pdf`}
             download
             className="inline-flex items-center gap-2 rounded-md bg-violet-600 px-6 py-2.5 text-sm font-medium text-white shadow-sm transition-colors hover:bg-violet-700"
           >

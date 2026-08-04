@@ -10,18 +10,39 @@ type ExperienceItem = {
 
 const EXPERIENCES: ExperienceItem[] = [
   {
-    role: 'Développeur Web',
-    company: "Nom de l'entreprise",
-    period: '2024 — Présent',
+    role: 'Développeur Web FULL STACK (PHP/Symfony/React/Node.js/Docker/Git/CI/CD)',
+    company: "KOLAB GROUP",
+    period: '2018 — Présent',
     description:
       "Développement et maintenance d'applications web, collaboration avec l'équipe produit et design.",
   },
   {
-    role: 'Stagiaire Développeur',
-    company: "Nom de l'entreprise",
-    period: '2023 — 2024',
+    role: 'Développeur WEB (Framework Symfony)',
+    company: "Ministère de l'Education Nationale",
+    period: '2015 — 2024',
     description:
-      "Participation à la conception d'interfaces et à l'intégration de fonctionnalités.",
+      "Maintenance projet intranet en utilisant le framework Symfony.",
+  },
+  {
+    role: 'Développeur CMS (Drupal/Wordpress)',
+    company: "NETAPSYS Madagascar",
+    period: '2011 — 2015',
+    description:
+      "Développeur CMS Drupal et Wordpress.",
+  },
+  {
+    role: 'Développeur WEB (PHP/CMS Typo3)',
+    company: "Interlatitudes Madagascar",
+    period: '2010 — 2011',
+    description:
+      "Développement et maintenance d'applications web avec interaction du logiciel Asterisk.",
+  },
+  {
+    role: 'Développeur WEB (Framework Symfony)',
+    company: "Ankoay Consulting",
+    period: '2009 — 2010',
+    description:
+      "Conception, développement et maintenance du système d'information.",
   },
 ]
 

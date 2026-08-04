@@ -1,4 +1,4 @@
-import { Code2, Server, Wrench } from 'lucide-react'
+import { Code, Code2, Database, Package, Server, Wrench } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import Reveal from '../components/Reveal'
 
@@ -12,17 +12,32 @@ const SKILL_GROUPS: SkillGroup[] = [
   {
     category: 'Frontend',
     icon: Code2,
-    items: ['HTML', 'CSS', 'JavaScript', 'React', 'Vite'],
+    items: [ 'React', 'HTML', 'CSS', 'JavaScript', 'Vite', 'Tailwind CSS', 'TypeScript'],
   },
   {
     category: 'Backend',
     icon: Server,
-    items: ['Node.js', 'Express', 'REST API', 'SQL'],
+    items: ['Node.js', 'PHP', 'Symfony REST API', 'Express', 'API Rest', 'MySQL'],
   },
   {
     category: 'Outils',
     icon: Wrench,
-    items: ['Git', 'GitHub', 'VS Code', 'Figma'],
+    items: ['Git', 'Docker', 'GitHub', 'Cursor'],
+  },
+  {
+    category: 'Bases de données',
+    icon: Database,
+    items: ['MySQL', 'PostgreSQL'],
+  },
+  {
+    category: 'Framework / CMS',
+    icon: Package,
+    items: ['Symfony', 'Drupal', 'WordPress', 'MediaWiki'],
+  },
+  {
+    category: 'Langages de programmation',
+    icon: Code,
+    items: ['PHP', 'JavaScript', 'HTML', 'CSS', "SQL"],
   },
 ]
 

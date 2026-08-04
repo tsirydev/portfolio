@@ -12,23 +12,23 @@ type Project = {
 
 const PROJECTS: Project[] = [
   {
-    title: 'Nom du projet 1',
-    description: 'Courte description du projet et des problèmes résolus.',
-    tags: ['React', 'Vite'],
+    title: 'Frontend React (Projet confidentiel)',
+    description: 'Migration de l\'ancien site web (Symfony Frontend) en React.',
+    tags: ['React', 'Vite', 'Tailwind CSS', 'TypeScript', 'API Rest', 'Symfony', 'MySQL'],
     demo: '#',
     repo: '#',
   },
   {
-    title: 'Nom du projet 2',
-    description: 'Courte description du projet et des problèmes résolus.',
-    tags: ['JavaScript', 'API'],
+    title: 'Extraction document (Projet confidentiel)',
+    description: 'Extraction de données dans un document avec API AI.',
+    tags: ['React', 'Node.js', 'API', 'OpenAI', 'Express', 'MySQL', 'Tailwind CSS'],
     demo: '#',
     repo: '#',
   },
   {
-    title: 'Nom du projet 3',
-    description: 'Courte description du projet et des problèmes résolus.',
-    tags: ['Node.js', 'SQL'],
+    title: 'Intranet (Projet confidentiel)',
+    description: 'Maintenance et développement de l\'intranet du Ministère de l\'Education Nationale.',
+    tags: ['PHP', 'Symfony', 'MySQL', 'API Rest', 'jQuery', 'Bootstrap'],
     demo: '#',
     repo: '#',
   },

@@ -10,9 +10,13 @@ function Hero() {
         initial={{ opacity: 0, scale: 0.85 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.5 }}
-        className="flex size-28 items-center justify-center rounded-full bg-gradient-to-br from-violet-500 to-fuchsia-500 text-3xl font-semibold text-white shadow-lg shadow-violet-500/20"
+        className="size-28 overflow-hidden rounded-full bg-gradient-to-br from-violet-500 to-fuchsia-500 shadow-lg shadow-violet-500/20"
       >
-        VN
+        <img
+          src={`${import.meta.env.BASE_URL}photo.jpg`}
+          alt="Tsiry RARIVOSON"
+          className="size-full object-cover"
+        />
       </motion.div>
 
       <motion.p
@@ -30,7 +34,7 @@ function Hero() {
         transition={{ duration: 0.5, delay: 0.25 }}
         className="mt-2 text-4xl font-bold text-slate-900 md:text-6xl dark:text-white"
       >
-        Votre Nom
+        Tsiry RARIVOSON
       </motion.h1>
 
       <motion.p

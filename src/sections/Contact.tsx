@@ -16,16 +16,16 @@ function Contact() {
             <div className="flex flex-col gap-3 text-slate-600 dark:text-slate-400">
               <p className="flex items-center gap-2">
                 <Mail size={16} className="text-violet-600 dark:text-violet-400" />
-                votre.email@example.com
+                tsirydev.pro@gmail.com
               </p>
               <p className="flex items-center gap-2">
                 <MapPin size={16} className="text-violet-600 dark:text-violet-400" />
-                Ville, Pays
+                Antananrivo, Madagascar
               </p>
             </div>
             <form
               className="flex flex-col gap-4"
-              action="mailto:votre.email@example.com"
+              action="mailto:tsirydev.pro@gmail.com"
               method="post"
               encType="text/plain"
             >

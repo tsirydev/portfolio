@@ -22,7 +22,7 @@ function Github() {
                 GitHub.
               </p>
               <a
-                href="https://github.com/votre-utilisateur"
+                href="https://github.com/tsirydev"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 rounded-md border border-slate-300 px-6 py-2.5 text-sm font-medium text-slate-700 transition-colors hover:border-violet-400 hover:text-violet-600 dark:border-slate-700 dark:text-slate-200 dark:hover:border-violet-500 dark:hover:text-violet-400"
